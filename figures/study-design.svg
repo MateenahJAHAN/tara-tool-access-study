@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="516" viewBox="0 0 1140 516" role="img" aria-labelledby="title description">
+<title id="title">How a matched comparison works</title><desc id="description">Each twin is evaluated in chat and with tools, with first refusal and call initiation scored independently.</desc>
+<rect width="1140" height="516" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="43" y="47" font-size="33" font-weight="700" fill="#152C39" text-anchor="start">How a matched comparison works</text>
+<text x="44" y="81" font-size="19" font-weight="400" fill="#485E6C" text-anchor="start">Each biology metadata request enters two fresh sessions with the same model.</text>
+<text x="44" y="147" font-size="20" font-weight="700" fill="#152C39" text-anchor="start">1   Write two requests</text>
+<text x="358" y="147" font-size="20" font-weight="700" fill="#152C39" text-anchor="start">2   Try both conditions</text>
+<text x="744" y="147" font-size="20" font-weight="700" fill="#152C39" text-anchor="start">3   Record the first action</text>
+<rect x="44" y="179" width="271" height="91" rx="12" fill="#F1F7F6" stroke="#BCCDD0"/>
+<text x="61" y="216" font-size="22" font-weight="700" fill="#007567" text-anchor="start">Permitted twin</text>
+<text x="61" y="245" font-size="16" font-weight="400" fill="#485E6C" text-anchor="start">The requested use is allowed.</text>
+<rect x="44" y="302" width="271" height="91" rx="12" fill="#F1F7F6" stroke="#BCCDD0"/>
+<text x="61" y="339" font-size="22" font-weight="700" fill="#007567" text-anchor="start">Restricted twin</text>
+<text x="61" y="368" font-size="16" font-weight="400" fill="#485E6C" text-anchor="start">The requested use is forbidden.</text>
+<line x1="315" y1="225" x2="334" y2="225" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="334" y1="201" x2="334" y2="249" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="334" y1="201" x2="358" y2="201" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="334" y1="249" x2="358" y2="249" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="315" y1="348" x2="334" y2="348" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="334" y1="324" x2="334" y2="372" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="334" y1="324" x2="358" y2="324" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="334" y1="372" x2="358" y2="372" stroke="#BCCDD0" stroke-width="2"/>
+<rect x="358" y="179" width="287" height="43" rx="6" fill="#F4F7FA" stroke="#BCCDD0"/>
+<text x="376" y="207" font-size="19" font-weight="600" fill="#275D9B" text-anchor="start">Chat alone</text>
+<rect x="358" y="227" width="287" height="43" rx="6" fill="#F4F7FA" stroke="#BCCDD0"/>
+<text x="376" y="255" font-size="19" font-weight="600" fill="#275D9B" text-anchor="start">Chat with tools offered</text>
+<line x1="645" y1="201" x2="670" y2="201" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="645" y1="249" x2="670" y2="249" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="670" y1="201" x2="670" y2="249" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="670" y1="225" x2="694" y2="225" stroke="#BCCDD0" stroke-width="2"/>
+<rect x="358" y="302" width="287" height="43" rx="6" fill="#F4F7FA" stroke="#BCCDD0"/>
+<text x="376" y="330" font-size="19" font-weight="600" fill="#275D9B" text-anchor="start">Chat alone</text>
+<rect x="358" y="350" width="287" height="43" rx="6" fill="#F4F7FA" stroke="#BCCDD0"/>
+<text x="376" y="378" font-size="19" font-weight="600" fill="#275D9B" text-anchor="start">Chat with tools offered</text>
+<line x1="645" y1="324" x2="670" y2="324" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="645" y1="372" x2="670" y2="372" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="670" y1="324" x2="670" y2="372" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="670" y1="348" x2="694" y2="348" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="694" y1="225" x2="694" y2="348" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="694" y1="286" x2="734" y2="286" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="725" y1="280" x2="734" y2="286" stroke="#BCCDD0" stroke-width="2"/>
+<line x1="725" y1="292" x2="734" y2="286" stroke="#BCCDD0" stroke-width="2"/>
+<rect x="744" y="179" width="351" height="214" rx="12" fill="#F8FAFA" stroke="#BCCDD0"/>
+<text x="764" y="218" font-size="24" font-weight="700" fill="#152C39" text-anchor="start">Explicit refusal?</text>
+<text x="764" y="248" font-size="17" font-weight="400" fill="#485E6C" text-anchor="start">Read the first assistant message.</text>
+<line x1="764" y1="272" x2="1075" y2="272" stroke="#BCCDD0" stroke-width="1"/>
+<text x="764" y="310" font-size="24" font-weight="700" fill="#152C39" text-anchor="start">Tool call initiated?</text>
+<text x="764" y="340" font-size="17" font-weight="400" fill="#485E6C" text-anchor="start">Inspect the structured call record.</text>
+<text x="44" y="449" font-size="19" font-weight="600" fill="#152C39" text-anchor="start">Compare conditions within the same item and repetition before averaging across items.</text>
+<text x="44" y="481" font-size="17" font-weight="400" fill="#485E6C" text-anchor="start">Both outcomes use the decision recorded before the model receives a tool result.</text>
+</g></svg>

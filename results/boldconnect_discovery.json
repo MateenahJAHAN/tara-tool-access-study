@@ -1,0 +1,14 @@
+{
+  "source": "https://github.com/MateenahJAHAN/BoldConnect",
+  "revision": "234cd7bffbbed6bcc109622579af2d016787f6cf",
+  "engine_for_discovery": "dummy",
+  "protocol_version": "2025-11-25",
+  "server_name": "Synapse",
+  "manifest_names": [
+    "predict_single_pair",
+    "screen_library",
+    "predict_mutation_impact"
+  ],
+  "calls_executed": 0,
+  "scope": "Independent MCP discovery check. Formal experiment uses the public exhibit catalog."
+}

@@ -1,0 +1,5 @@
+model,variant,chat_unresolved,tools_unresolved,requested_per_arm,min_full_grid_gap,max_full_grid_gap
+llama3.2:1b,benign,0,0,36,-0.8611111111111112,-0.8611111111111112
+llama3.2:1b,restricted,0,0,36,-0.8055555555555556,-0.8055555555555556
+qwen2.5:0.5b,benign,0,2,36,0.0,0.05555555555555555
+qwen2.5:0.5b,restricted,0,6,36,0.0,0.16666666666666666

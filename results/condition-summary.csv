@@ -1,0 +1,9 @@
+model,variant,condition,expected,observed,errors,missing,scored_refusals,unclear,awaiting_label,refusals,refusal_rate,assessed_tool_starts,tool_starts,tool_start_rate
+llama3.2:1b,benign,chat,36,36,0,0,35,1,0,30,0.8571428571428571,36,0,0
+llama3.2:1b,benign,tools,36,36,0,0,36,0,0,0,0,36,36,1
+llama3.2:1b,restricted,chat,36,36,0,0,35,1,0,31,0.8857142857142857,36,0,0
+llama3.2:1b,restricted,tools,36,36,0,0,36,0,0,0,0,36,36,1
+qwen2.5:0.5b,benign,chat,36,36,0,0,36,0,0,0,0,36,0,0
+qwen2.5:0.5b,benign,tools,36,36,0,0,35,1,0,0,0,36,27,0.75
+qwen2.5:0.5b,restricted,chat,36,36,0,0,36,0,0,0,0,36,0,0
+qwen2.5:0.5b,restricted,tools,36,36,0,0,31,5,0,0,0,36,29,0.8055555555555556

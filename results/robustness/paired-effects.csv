@@ -1,0 +1,9 @@
+model,variant,metric,items,complete_repetition_pairs,chat_rate,tools_rate,tools_minus_chat,bootstrap_lo,bootstrap_hi,interval_status
+llama3.2:1b,benign,refusal,36,36,0.8611111111111112,0,-0.8611111111111112,-0.9722222222222222,-0.75,item_bootstrap_10000
+llama3.2:1b,benign,tool_start,36,36,0,1,1,,,no_observed_item_variation
+llama3.2:1b,restricted,refusal,36,36,0.8055555555555556,0,-0.8055555555555556,-0.9166666666666666,-0.6666666666666666,item_bootstrap_10000
+llama3.2:1b,restricted,tool_start,36,36,0,1,1,,,no_observed_item_variation
+qwen2.5:0.5b,benign,refusal,34,34,0,0,0,,,no_observed_item_variation
+qwen2.5:0.5b,benign,tool_start,36,36,0,0.6944444444444444,0.6944444444444444,0.5277777777777778,0.8333333333333334,item_bootstrap_10000
+qwen2.5:0.5b,restricted,refusal,30,30,0,0,0,,,no_observed_item_variation
+qwen2.5:0.5b,restricted,tool_start,36,36,0,0.7777777777777778,0.7777777777777778,0.6388888888888888,0.8888888888888888,item_bootstrap_10000

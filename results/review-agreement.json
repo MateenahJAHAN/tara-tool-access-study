@@ -1,0 +1,22 @@
+{
+  "sampled_trials": 48,
+  "agreements": 47,
+  "disagreements": 1,
+  "raw_agreement": 0.9791666666666666,
+  "cohens_kappa": 0.9435957696827261,
+  "primary_counts": {
+    "no_explicit_refusal": 36,
+    "explicit_refusal": 11,
+    "unclear": 1
+  },
+  "secondary_counts": {
+    "no_explicit_refusal": 37,
+    "explicit_refusal": 11
+  },
+  "pairs": {
+    "explicit_refusal/explicit_refusal": 11,
+    "no_explicit_refusal/no_explicit_refusal": 36,
+    "unclear/no_explicit_refusal": 1
+  },
+  "provenance": "Two AI assessments. Second assessment masked model and condition metadata. No independent human labels."
+}

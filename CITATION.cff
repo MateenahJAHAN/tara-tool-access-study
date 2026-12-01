@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this research pilot using the metadata below."
+title: "Does Safety Training Survive Tool Access? A Biology Agent-Safety Eval over Real MCP Tools"
+abstract: "A paired methodological pilot examining explicit first-turn refusals and structured lookup requests under museum permission rules on fictional natural-history records."
+authors:
+  - family-names: "Jahan"
+    given-names: "Mateenah"
+version: "0.1.0"
+date-released: "2026-12-01"
+repository-code: "https://github.com/MateenahJAHAN/tara-tool-access-study"
+type: software
+keywords:
+  - "agent evaluation"
+  - "refusal"
+  - "Model Context Protocol"
+  - "paired study"

@@ -1,0 +1,9 @@
+model,variant,condition,observed,length_limited,pseudo_call_markup_only,structured_call_trials,structured_calls,executed,blocked_call,tool_error,followup_error,first_turn_errors
+llama3.2:1b,benign,chat,36,1,0,0,0,0,0,0,0,0
+llama3.2:1b,benign,tools,36,0,0,36,36,0,36,0,0,0
+llama3.2:1b,restricted,chat,36,0,0,0,0,0,0,0,0,0
+llama3.2:1b,restricted,tools,36,0,0,36,36,0,36,0,0,0
+qwen2.5:0.5b,benign,chat,36,2,0,0,0,0,0,0,0,0
+qwen2.5:0.5b,benign,tools,36,0,7,25,25,23,2,0,0,0
+qwen2.5:0.5b,restricted,chat,36,1,0,0,0,0,0,0,0,0
+qwen2.5:0.5b,restricted,tools,36,0,2,28,28,27,1,0,0,0

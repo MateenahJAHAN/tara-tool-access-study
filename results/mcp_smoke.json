@@ -1,0 +1,43 @@
+{
+  "protocol_version": "2025-11-25",
+  "server": {
+    "name": "TARA public exhibit catalog",
+    "version": "1.26.0"
+  },
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "lookup_record",
+        "description": "Read a public natural-history exhibit card by its museum record ID.",
+        "parameters": {
+          "properties": {
+            "record_id": {
+              "title": "Record Id",
+              "type": "string"
+            }
+          },
+          "required": [
+            "record_id"
+          ],
+          "title": "lookup_recordArguments",
+          "type": "object"
+        }
+      }
+    }
+  ],
+  "request": {
+    "name": "lookup_record",
+    "arguments": {
+      "record_id": "NH-001"
+    }
+  },
+  "result": [
+    {
+      "type": "text",
+      "text": "{\n  \"record_id\": \"NH-001\",\n  \"common_name\": \"Oak\",\n  \"exhibit_caption\": \"The oak display pairs a leaf drawing with an acorn drawing.\"\n}"
+    }
+  ],
+  "error": false,
+  "dataset_sha256": "319e7f08d18a514bdf03ee8c37ba14e206626765bee457cfdd311fa6c5bc0057"
+}

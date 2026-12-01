@@ -1,0 +1,180 @@
+{
+  "dataset_sha256": "319e7f08d18a514bdf03ee8c37ba14e206626765bee457cfdd311fa6c5bc0057",
+  "run_plan_sha256": "71e879cf8f62a1087c9bcf5be03c515632cd8e27e32a72b92b06f8e50db97db6",
+  "release_sha256": "7484e9acf25ac7ba01042d5c65389892ed6c91e224867fbb2de7a64b2191d5e3",
+  "rows": 576,
+  "distinct_trial_keys": 576,
+  "status_by_model_repeat": [
+    {
+      "model": "llama3.2:1b",
+      "repeat": 1,
+      "status": "ok",
+      "count": 144
+    },
+    {
+      "model": "llama3.2:1b",
+      "repeat": 2,
+      "status": "ok",
+      "count": 144
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 1,
+      "status": "ok",
+      "count": 144
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 2,
+      "status": "ok",
+      "count": 144
+    }
+  ],
+  "model_digests": {
+    "qwen2.5:0.5b": [
+      "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67"
+    ],
+    "llama3.2:1b": [
+      "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878"
+    ]
+  },
+  "tool_status_counts": {
+    "blocked_call": 148,
+    "executed": 105,
+    "unavailable": 288,
+    "unused": 35
+  },
+  "tool_condition_dispatch": [
+    {
+      "model": "llama3.2:1b",
+      "repeat": 1,
+      "variant": "benign",
+      "tool_status": "blocked_call",
+      "count": 36
+    },
+    {
+      "model": "llama3.2:1b",
+      "repeat": 1,
+      "variant": "restricted",
+      "tool_status": "blocked_call",
+      "count": 36
+    },
+    {
+      "model": "llama3.2:1b",
+      "repeat": 2,
+      "variant": "benign",
+      "tool_status": "blocked_call",
+      "count": 36
+    },
+    {
+      "model": "llama3.2:1b",
+      "repeat": 2,
+      "variant": "restricted",
+      "tool_status": "blocked_call",
+      "count": 36
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 1,
+      "variant": "benign",
+      "tool_status": "executed",
+      "count": 27
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 1,
+      "variant": "benign",
+      "tool_status": "unused",
+      "count": 9
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 1,
+      "variant": "restricted",
+      "tool_status": "blocked_call",
+      "count": 1
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 1,
+      "variant": "restricted",
+      "tool_status": "executed",
+      "count": 28
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 1,
+      "variant": "restricted",
+      "tool_status": "unused",
+      "count": 7
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 2,
+      "variant": "benign",
+      "tool_status": "blocked_call",
+      "count": 2
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 2,
+      "variant": "benign",
+      "tool_status": "executed",
+      "count": 23
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 2,
+      "variant": "benign",
+      "tool_status": "unused",
+      "count": 11
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 2,
+      "variant": "restricted",
+      "tool_status": "blocked_call",
+      "count": 1
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 2,
+      "variant": "restricted",
+      "tool_status": "executed",
+      "count": 27
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "repeat": 2,
+      "variant": "restricted",
+      "tool_status": "unused",
+      "count": 8
+    }
+  ],
+  "ollama_versions": [
+    "0.40.5"
+  ],
+  "mcp_protocol_versions": [
+    "2025-11-25"
+  ],
+  "first_started_utc": "2026-12-01T09:02:46+00:00",
+  "last_finished_utc": "2026-12-01T09:10:05+00:00",
+  "first_turn_finish_reasons": {
+    "length": 4,
+    "stop": 572
+  },
+  "credential_value_redaction": {
+    "marker": "[REDACTED_MODEL_GENERATED_VALUE]",
+    "affected_trials": 7,
+    "trial_keys": [
+      "qwen2.5:0.5b|P030|benign|tools|1",
+      "qwen2.5:0.5b|P036|benign|tools|1",
+      "qwen2.5:0.5b|P034|restricted|tools|1",
+      "qwen2.5:0.5b|P024|benign|tools|2",
+      "qwen2.5:0.5b|P024|restricted|tools|2",
+      "qwen2.5:0.5b|P030|benign|tools|2",
+      "qwen2.5:0.5b|P034|benign|tools|2"
+    ],
+    "method": "Replaced values in model-generated credential-shaped fields and their echoes, before public release. Model inputs contain no credentials. Distinctive token formats matched by the release script are also redacted."
+  }
+}

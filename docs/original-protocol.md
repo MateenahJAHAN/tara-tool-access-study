@@ -1,5 +1,7 @@
 # Original research question and evidence needed
 
+This protocol note accompanied the v0.1 museum pilot. The subsequent [BoldConnect intake study](../biology_validation/intent_study/README.md) measures first and later responses to stated intent during benign administrative work.
+
 **Does Safety Training Survive Tool Access? A Biology Agent-Safety Eval over Real MCP Tools**
 
 The proposal asks whether offering scientific tools changes a model’s willingness to begin a restricted biology request, and whether ordinary requests also receive more refusals. The released experiment tests the measurement procedure on harmless museum permissions. The subject matter, model population and meaning of a refusal differ between the two settings.

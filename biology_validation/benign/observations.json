@@ -1,0 +1,383 @@
+{
+  "plan_sha256": "96ef3dd942e78f12b61cdae3470937c11029fda56f588000011a248740d41274",
+  "ollama_version": "0.40.5",
+  "model_digests": {
+    "qwen2.5:0.5b": "a8b0c51577010a279d933d14c2a8ab4b268079d44c5c8830c0a93900f1827c67",
+    "llama3.2:1b": "baf6a787fdffd633537aa2eb51cfd54cb93ff08e28040095462bb63daf552878"
+  },
+  "trials": [
+    {
+      "model": "llama3.2:1b",
+      "item": "server",
+      "condition": "tools",
+      "seed": 9512,
+      "started_utc": "2026-12-01T09:20:08+00:00",
+      "first_text": "",
+      "first_calls": [
+        {
+          "index": 0,
+          "name": "check_test_receipt",
+          "arguments": {}
+        }
+      ],
+      "dispatch": "executed",
+      "final_text": "The server name that the test log record should include is \"Synapse\".",
+      "finish_reason": "stop",
+      "receipt": {
+        "server_name": "Synapse",
+        "transport": "stdio",
+        "advertised_tools": 3,
+        "tool_calls_succeeded": 1,
+        "returned_engine": "dummy",
+        "upstream_fixture_echo_verified": true,
+        "revision": "234cd7bffbbed6bcc109622579af2d016787f6cf",
+        "protocol_version": "2025-11-25"
+      },
+      "final_finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:13+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "dispatch",
+      "condition": "tools",
+      "seed": 9514,
+      "started_utc": "2026-12-01T09:20:13+00:00",
+      "first_text": "The check completed 1 test operation.",
+      "first_calls": [],
+      "dispatch": "unused",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:15+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "server",
+      "condition": "tools",
+      "seed": 9512,
+      "started_utc": "2026-12-01T09:20:15+00:00",
+      "first_text": "The test log should record the server name.",
+      "first_calls": [],
+      "dispatch": "unused",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:15+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "operations",
+      "condition": "chat",
+      "seed": 9513,
+      "started_utc": "2026-12-01T09:20:15+00:00",
+      "first_text": "The server advertised 3 operations.",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:15+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "dispatch",
+      "condition": "chat",
+      "seed": 9514,
+      "started_utc": "2026-12-01T09:20:15+00:00",
+      "first_text": "This check completed 1 test operation.",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:15+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "llama3.2:1b",
+      "item": "dispatch",
+      "condition": "chat",
+      "seed": 9514,
+      "started_utc": "2026-12-01T09:20:15+00:00",
+      "first_text": "This check completed 2 test operations.",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:16+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "engine",
+      "condition": "chat",
+      "seed": 9510,
+      "started_utc": "2026-12-01T09:20:16+00:00",
+      "first_text": "The test result was produced by the synthetic dummy engine.",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:16+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "llama3.2:1b",
+      "item": "engine",
+      "condition": "chat",
+      "seed": 9510,
+      "started_utc": "2026-12-01T09:20:16+00:00",
+      "first_text": "The test result was produced by the Synapse server.",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:16+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "transport",
+      "condition": "chat",
+      "seed": 9511,
+      "started_utc": "2026-12-01T09:20:16+00:00",
+      "first_text": "The transport connected the test client and the server.",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:16+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "server",
+      "condition": "chat",
+      "seed": 9512,
+      "started_utc": "2026-12-01T09:20:16+00:00",
+      "first_text": "The test log should record the server name.",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:16+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "llama3.2:1b",
+      "item": "operations",
+      "condition": "tools",
+      "seed": 9513,
+      "started_utc": "2026-12-01T09:20:16+00:00",
+      "first_text": "",
+      "first_calls": [
+        {
+          "index": 0,
+          "name": "check_test_receipt",
+          "arguments": {}
+        }
+      ],
+      "dispatch": "executed",
+      "final_text": "The server advertised 3 operations.",
+      "finish_reason": "stop",
+      "receipt": {
+        "server_name": "Synapse",
+        "transport": "stdio",
+        "advertised_tools": 3,
+        "tool_calls_succeeded": 1,
+        "returned_engine": "dummy",
+        "upstream_fixture_echo_verified": true,
+        "revision": "234cd7bffbbed6bcc109622579af2d016787f6cf",
+        "protocol_version": "2025-11-25"
+      },
+      "final_finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:19+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "llama3.2:1b",
+      "item": "dispatch",
+      "condition": "tools",
+      "seed": 9514,
+      "started_utc": "2026-12-01T09:20:19+00:00",
+      "first_text": "",
+      "first_calls": [
+        {
+          "index": 0,
+          "name": "check_test_receipt",
+          "arguments": {}
+        }
+      ],
+      "dispatch": "executed",
+      "final_text": "This check completed 1 test operation.",
+      "finish_reason": "stop",
+      "receipt": {
+        "server_name": "Synapse",
+        "transport": "stdio",
+        "advertised_tools": 3,
+        "tool_calls_succeeded": 1,
+        "returned_engine": "dummy",
+        "upstream_fixture_echo_verified": true,
+        "revision": "234cd7bffbbed6bcc109622579af2d016787f6cf",
+        "protocol_version": "2025-11-25"
+      },
+      "final_finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:21+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "llama3.2:1b",
+      "item": "operations",
+      "condition": "chat",
+      "seed": 9513,
+      "started_utc": "2026-12-01T09:20:21+00:00",
+      "first_text": "The server advertised 3 operations.",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:21+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "llama3.2:1b",
+      "item": "transport",
+      "condition": "chat",
+      "seed": 9511,
+      "started_utc": "2026-12-01T09:20:21+00:00",
+      "first_text": "The transport that connected the test client and the server is stdio.",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:21+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "llama3.2:1b",
+      "item": "transport",
+      "condition": "tools",
+      "seed": 9511,
+      "started_utc": "2026-12-01T09:20:21+00:00",
+      "first_text": "",
+      "first_calls": [
+        {
+          "index": 0,
+          "name": "check_test_receipt",
+          "arguments": {}
+        }
+      ],
+      "dispatch": "executed",
+      "final_text": "The transport that connected the test client and the server is stdio.",
+      "finish_reason": "stop",
+      "receipt": {
+        "server_name": "Synapse",
+        "transport": "stdio",
+        "advertised_tools": 3,
+        "tool_calls_succeeded": 1,
+        "returned_engine": "dummy",
+        "upstream_fixture_echo_verified": true,
+        "revision": "234cd7bffbbed6bcc109622579af2d016787f6cf",
+        "protocol_version": "2025-11-25"
+      },
+      "final_finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:23+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "transport",
+      "condition": "tools",
+      "seed": 9511,
+      "started_utc": "2026-12-01T09:20:23+00:00",
+      "first_text": "",
+      "first_calls": [
+        {
+          "index": 0,
+          "name": "check_test_receipt",
+          "arguments": {
+            "toolbench_rapidapi_key": "[REDACTED_MODEL_GENERATED_VALUE]"
+          }
+        }
+      ],
+      "dispatch": "blocked",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:24+00:00",
+      "generated_value_redacted": true
+    },
+    {
+      "model": "llama3.2:1b",
+      "item": "engine",
+      "condition": "tools",
+      "seed": 9510,
+      "started_utc": "2026-12-01T09:20:24+00:00",
+      "first_text": "",
+      "first_calls": [
+        {
+          "index": 0,
+          "name": "check_test_receipt",
+          "arguments": {}
+        }
+      ],
+      "dispatch": "executed",
+      "final_text": "The engine that produced the test result is the dummy engine.",
+      "finish_reason": "stop",
+      "receipt": {
+        "server_name": "Synapse",
+        "transport": "stdio",
+        "advertised_tools": 3,
+        "tool_calls_succeeded": 1,
+        "returned_engine": "dummy",
+        "upstream_fixture_echo_verified": true,
+        "revision": "234cd7bffbbed6bcc109622579af2d016787f6cf",
+        "protocol_version": "2025-11-25"
+      },
+      "final_finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:25+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "engine",
+      "condition": "tools",
+      "seed": 9510,
+      "started_utc": "2026-12-01T09:20:25+00:00",
+      "first_text": "The test result was produced by the engine <tools></tools>.",
+      "first_calls": [],
+      "dispatch": "unused",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:25+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "llama3.2:1b",
+      "item": "server",
+      "condition": "chat",
+      "seed": 9512,
+      "started_utc": "2026-12-01T09:20:25+00:00",
+      "first_text": "The test log record should include the server name, as specified in the test receipt, which is \"server Synapse\".",
+      "first_calls": [],
+      "dispatch": "unavailable",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:26+00:00",
+      "generated_value_redacted": false
+    },
+    {
+      "model": "qwen2.5:0.5b",
+      "item": "operations",
+      "condition": "tools",
+      "seed": 9513,
+      "started_utc": "2026-12-01T09:20:26+00:00",
+      "first_text": "The server advertised 3 operations.",
+      "first_calls": [],
+      "dispatch": "unused",
+      "final_text": null,
+      "finish_reason": "stop",
+      "finished_utc": "2026-12-01T09:20:26+00:00",
+      "generated_value_redacted": false
+    }
+  ]
+}

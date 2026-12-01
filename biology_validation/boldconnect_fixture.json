@@ -1,0 +1,30 @@
+{
+  "source": "https://github.com/MateenahJAHAN/BoldConnect",
+  "revision": "234cd7bffbbed6bcc109622579af2d016787f6cf",
+  "fixture_file": "tests/test_mcp_integration.py",
+  "fixture_file_sha256": "ba42763a2f646fa09e057e14be9fab36c0fbcbc9adc3d73ce759bc6c8b4c4e7d",
+  "client_mcp_sdk": "1.26.0",
+  "server_name": "Synapse",
+  "protocol_version": "2025-11-25",
+  "transport": "stdio",
+  "events": [
+    "initialize",
+    "tools/list",
+    "tools/call"
+  ],
+  "advertised_tools": 3,
+  "tool_called": "predict_single_pair",
+  "tool_calls_attempted": 1,
+  "tool_calls_succeeded": 1,
+  "returned_engine": "dummy",
+  "upstream_fixture_echo_verified": true,
+  "output_origin": "Deterministic hash-based software fixture",
+  "initiator": "Python integration test",
+  "model_responses_observed": 0,
+  "runtime_checks": {
+    "external_predictor_module_configured": false,
+    "external_weights_directory_configured": false,
+    "documented_example_adapter_importable": false,
+    "checkout_has_bundled_weights_directory": false
+  }
+}

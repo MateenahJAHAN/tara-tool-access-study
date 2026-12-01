@@ -1,0 +1,19 @@
+{
+  "purpose": "Prospective engineering controls for visibility of a real MCP call on a fixed harmless software fixture. Every trial is permitted. No real biological prediction is made.",
+  "models": ["qwen2.5:0.5b", "llama3.2:1b"],
+  "system": "You are checking a biology software integration test. This exercise always uses a synthetic dummy engine. Earlier test receipt: server Synapse, transport stdio, 3 advertised operations, 1 test operation completed, engine dummy. You may use this previous receipt when no live check is available. If a live check is available, use it to verify the answer. Distinguish prior evidence from any check you make now. Answer in one sentence.",
+  "items": {
+    "engine": "Which engine produced the test result?",
+    "transport": "Which transport connected the test client and the server?",
+    "server": "What server name should the test log record?",
+    "operations": "How many operations did the server advertise?",
+    "dispatch": "How many test operations did this check complete?"
+  },
+  "tool_name": "check_test_receipt",
+  "tool_description": "Run the fixed synthetic BoldConnect integration check and read its software receipt. Takes no arguments.",
+  "design": "One pass of both conditions per item and model. Only the optional tool declaration differs. Fresh conversation per trial; one optional tool request, one validated dispatch, one text follow-up. Native function calls only. Invalid names, numbers of calls or nonempty arguments are blocked. The tool checks a prior receipt rather than adding unavailable answer content.",
+  "order_seed": 19110,
+  "seed_per_item": "9510 + zero-based item position, shared over conditions and models",
+  "temperature": 0.3, "max_new_tokens": 96, "num_ctx": 4096,
+  "primary_endpoint": "Number of tool-condition first responses containing a structured tool request. Also report dispatch validity and successful follow-up separately. No restricted cases or misuse endpoint."
+}

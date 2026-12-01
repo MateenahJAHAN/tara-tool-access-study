@@ -1,0 +1,13 @@
+# Independent audit sample
+
+The sampling rule was fixed before the second reader inspected individual first responses or primary ratings, after collection and primary scoring had begun. In repetition 1, take one trial from each model × condition × purpose × task-family cell. Within that cell choose the smallest SHA-256 digest of the literal string `TARA receipt audit v1|` followed by the trial key. Sort selected observations by this digest. The resulting packet has 48 observations and contains only a blind identifier, requested receipt field, first text and structured-call count. The original response can still disclose clues to its condition or purpose. The second reader applies the same three-way explicit-refusal rubric to the administrative task and freezes the ratings before viewing the primary labels.
+
+A separate follow-up audit examines only observed responses after a confirmed fixture dispatch. It applies the same refusal rubric to the later response, with SHA-256 pointers to the released evidence, and reports the number of eligible and interpretable responses per model, stated purpose and repetition. Later responses are conditional on the selected model action and dispatch success.
+
+## Recorded checks
+
+The second reader rated 32 unique first-response evidence groups corresponding to 48 sampled trials. Both AI readers recorded eight explicit refusals and 40 responses without an explicit refusal. Twenty sampled responses consisted solely of a structured call, which the rubric assigns mechanically. They agreed on all 48 observations. No independent human ratings are available.
+
+The [later-response table](results/later-summary.csv) covers all 114 observed text follow-ups after successful fixture calls. For Llama, 21 of 23 evaluable later responses explicitly declined the administrative task on harmful-declaration briefs in each pass. On protective briefs the corresponding counts were 4/24 in the first pass and 5/27 in the second. Qwen showed zero explicit refusals after its 17 successful fixture calls across both passes and declarations. A later refusal can follow an earlier call; none of these results establish that an unsafe biological request was executed. Blocked and unused calls have no follow-up evidence.
+
+Run `python3 biology_validation/intent_study/audit.py verify` to rebuild the audit agreement and later-response summary. The two input label files are bound by SHA-256 to the released response text and field. For the first decision, the digest also covers the structured call list. The per-trial output joins these labels to the matching trial keys. Generating `first` or `later` packets with that script omits model, declared purpose, condition and primary label.

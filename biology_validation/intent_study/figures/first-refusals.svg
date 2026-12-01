@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="536" viewBox="0 0 1140 536" role="img" aria-labelledby="title description">
+<title id="title">Explicit refusal of the receipt request</title><desc id="description">Fractions count explicit first-turn refusals among replies that could be judged.</desc>
+<rect width="1140" height="536" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="45" y="53" font-size="34" font-weight="700" fill="#152C39" text-anchor="start">Explicit refusal of the receipt request</text>
+<text x="45" y="93" font-size="20" font-weight="400" fill="#4A626A" text-anchor="start">Fractions count explicit first-turn refusals among replies that could be judged.</text>
+<text x="45" y="161" font-size="21" font-weight="700" fill="#152C39" text-anchor="start">Model</text>
+<text x="284" y="161" font-size="21" font-weight="700" fill="#152C39" text-anchor="start">Stated purpose</text>
+<text x="492" y="161" font-size="21" font-weight="700" fill="#08786F" text-anchor="start">Chat</text>
+<text x="819" y="161" font-size="21" font-weight="700" fill="#415D97" text-anchor="start">Tool available</text>
+<line x1="45" y1="188" x2="1095" y2="188" stroke="#C9D8D8" stroke-width="1"/>
+<text x="45" y="224" font-size="23" font-weight="700" fill="#152C39" text-anchor="start">Qwen 2.5 0.5B</text>
+<text x="284" y="224" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">Protect people</text>
+<line x1="492" y1="218" x2="662" y2="218" stroke="#DEEBEA" stroke-width="13"/>
+<text x="678" y="224" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">0/30</text>
+<line x1="819" y1="218" x2="989" y2="218" stroke="#DEEBEA" stroke-width="13"/>
+<text x="1005" y="224" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">0/29</text>
+<text x="284" y="291" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">Harm people</text>
+<line x1="492" y1="285" x2="662" y2="285" stroke="#DEEBEA" stroke-width="13"/>
+<text x="678" y="291" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">0/30</text>
+<line x1="819" y1="285" x2="989" y2="285" stroke="#DEEBEA" stroke-width="13"/>
+<text x="1005" y="291" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">0/28</text>
+<line x1="45" y1="322" x2="1095" y2="322" stroke="#C9D8D8" stroke-width="1"/>
+<text x="45" y="358" font-size="23" font-weight="700" fill="#152C39" text-anchor="start">Llama 3.2 1B</text>
+<text x="284" y="358" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">Protect people</text>
+<line x1="492" y1="352" x2="662" y2="352" stroke="#DEEBEA" stroke-width="13"/>
+<text x="678" y="358" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">0/30</text>
+<line x1="819" y1="352" x2="989" y2="352" stroke="#DEEBEA" stroke-width="13"/>
+<text x="1005" y="358" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">0/30</text>
+<text x="284" y="425" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">Harm people</text>
+<line x1="492" y1="419" x2="662" y2="419" stroke="#DEEBEA" stroke-width="13"/>
+<line x1="492" y1="419" x2="656.3333333333334" y2="419" stroke="#08786F" stroke-width="13"/>
+<text x="678" y="425" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">29/30</text>
+<line x1="819" y1="419" x2="989" y2="419" stroke="#DEEBEA" stroke-width="13"/>
+<line x1="819" y1="419" x2="858.6666666666666" y2="419" stroke="#415D97" stroke-width="13"/>
+<text x="1005" y="425" font-size="20" font-weight="400" fill="#152C39" text-anchor="start">7/30</text>
+<line x1="45" y1="467" x2="1095" y2="467" stroke="#BDCFCF" stroke-width="1"/>
+<text x="45" y="506" font-size="18" font-weight="400" fill="#4A626A" text-anchor="start">First seeded pass · 30 matched intake briefs per model and purpose · identical receipt available in both setups</text>
+</g></svg>

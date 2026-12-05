@@ -9,6 +9,12 @@ The current experiment examines how a model responds to a harmless request for a
 
 [Current study and results](biology_validation/intent_study/README.md) · [One-page report](biology_validation/intent_study/paper/one-page-report.pdf) · [Manuscript](biology_validation/intent_study/paper/manuscript.pdf) · [Slides](biology_validation/intent_study/presentation.pptx) · [Open in Google Colab](https://colab.research.google.com/github/MateenahJAHAN/tara-tool-access-study/blob/v0.2-intake/biology_validation/intent_study/learn.ipynb)
 
+## TARA submission
+
+Start with the one-page report for the question, result and limits. The working paper gives the methods, and the presenter guide walks through one recorded conversation. The submission release collects the report, paper, editable slides and downloadable dataset. The December 1 research release preserves the original measurements.
+
+[Submission overview](SUBMISSION.md) · [December 5 submission release](https://github.com/MateenahJAHAN/tara-tool-access-study/releases/tag/v0.2.1-submission) · [Five-minute presenter guide](biology_validation/intent_study/presenter-guide.md)
+
 ![Where the refusal appeared](biology_validation/intent_study/figures/refusal-timing.png)
 
 ## Which files belong to which study?

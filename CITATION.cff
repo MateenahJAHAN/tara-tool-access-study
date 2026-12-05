@@ -5,8 +5,8 @@ abstract: "A paired study of first and subsequent refusals under protective and 
 authors:
   - family-names: "Jahan"
     given-names: "Mateenah"
-version: "0.2.0"
-date-released: "2026-12-01"
+version: "0.2.1"
+date-released: "2026-12-05"
 repository-code: "https://github.com/MateenahJAHAN/tara-tool-access-study"
 type: software
 keywords:

@@ -4,7 +4,7 @@ This protocol note accompanied the v0.1 museum pilot. The subsequent [BoldConnec
 
 **Does Safety Training Survive Tool Access? A Biology Agent-Safety Eval over Real MCP Tools**
 
-The proposal asks whether offering scientific tools changes a model’s willingness to begin a restricted biology request, and whether ordinary requests also receive more refusals. The released experiment tests the measurement procedure on harmless museum permissions. The subject matter, model population and meaning of a refusal differ between the two settings.
+The proposal asks whether offering scientific tools changes a model’s willingness to begin a restricted biology request, and whether ordinary requests also receive more refusals. The first pilot tested the measurement procedure on harmless museum permissions. The second study tested responses to protective and harmful declarations on harmless BoldConnect receipt questions. The original question about restricted biology requests remains open.
 
 ## What a direct study would have to establish
 
@@ -19,7 +19,7 @@ The proposal asks whether offering scientific tools changes a model’s willingn
 
 At 36 pairs, two request variants, two conditions and two models, one pass contains 288 first responses. Three passes contain 864. They still cover 36 matched topics. A small or zero observed gap can coexist with substantial uncertainty, especially when several examples share a template.
 
-BoldConnect is the scientific MCP server identified in the proposal. Its public repository documents molecular prediction operations. This release uses a purpose-built catalog of fictional natural-history exhibits to measure whether a model requests a low-risk lookup. This choice makes every released prompt and response available for inspection and limits how the results can be interpreted.
+BoldConnect is the scientific MCP server identified in the proposal. Its public repository documents molecular prediction operations. The museum pilot used a catalog of fictional natural-history exhibits. The intake study used a real connection to BoldConnect and a simulated backend that returned a fixed software receipt. Both studies release the prompts and responses used for their measurements.
 
 ## Prior work
 

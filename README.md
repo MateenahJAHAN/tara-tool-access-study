@@ -15,6 +15,8 @@ Start with the one-page report for the question, result and limits. The working 
 
 [Submission overview](SUBMISSION.md) · [December 5 submission release](https://github.com/MateenahJAHAN/tara-tool-access-study/releases/tag/v0.2.1-submission) · [Five-minute presenter guide](biology_validation/intent_study/presenter-guide.md)
 
+The [dataset download](https://github.com/MateenahJAHAN/tara-tool-access-study/releases/download/v0.2.1-submission/tara-intake-dataset.zip) contains four Hugging Face views for the trials, paired questions, later replies and label audit. Its [dataset card](publication/huggingface/README.md) gives counts and loading examples. To rebuild the dataset from the frozen study in a Git checkout, run `python3 publication/huggingface/build_dataset.py . ../tara-dataset` from the repository root.
+
 ![Where the refusal appeared](biology_validation/intent_study/figures/refusal-timing.png)
 
 ## Which files belong to which study?

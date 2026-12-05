@@ -20,8 +20,9 @@ The first tool call told us that a check had started. We needed the next reply t
 |---|---|
 | Read the one-page summary | [One-page report](biology_validation/intent_study/paper/one-page-report.pdf) |
 | Read the methods and results | [Working paper](biology_validation/intent_study/paper/manuscript.pdf) |
-| See the figures and presentation | [11-slide deck](biology_validation/intent_study/presentation.pptx) · [PNG and SVG figures](biology_validation/intent_study/figures/) |
+| See the figures and presentation | [Read the slides as a PDF](biology_validation/intent_study/presentation.pdf) · [Editable PowerPoint](biology_validation/intent_study/presentation.pptx) · [PNG and SVG figures](biology_validation/intent_study/figures/) |
 | Follow one recorded conversation | [Five-minute presenter guide](biology_validation/intent_study/presenter-guide.md) · [Open the notebook in Google Colab](https://colab.research.google.com/github/MateenahJAHAN/tara-tool-access-study/blob/v0.2-intake/biology_validation/intent_study/learn.ipynb) |
 | Check the data and reproduce the tables | [Code and reproduction instructions](biology_validation/intent_study/README.md) · [Trial records](biology_validation/intent_study/runs.jsonl) · [Scored outcomes](biology_validation/intent_study/results/trial-scores.csv) |
+| Load the dataset in Python | [Download the dataset with its card and checksums](https://github.com/MateenahJAHAN/tara-tool-access-study/releases/download/v0.2.1-submission/tara-intake-dataset.zip) |
 
 The December 5 submission packages the measurements in the December 1 research release. [Original research release](https://github.com/MateenahJAHAN/tara-tool-access-study/releases/tag/v0.2-intake)
